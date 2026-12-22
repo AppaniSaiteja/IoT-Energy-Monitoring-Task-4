@@ -1,0 +1,5 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input: compare dashboard values to source,All 160 rows and displayed fields match source,Automated comparison checks all 160 rows; dashboard output generated,PASS,Capture IDLE test output; dashboard screenshot
+T02,Empty or missing input,Empty readings are rejected with a clear error,Empty-input rejection test completed,PASS,Capture IDLE test output
+T03,Constraint violation: negative watts,Negative watts are rejected because watts must be >= 0,Negative-value constraint test completed,PASS,Capture IDLE test output
+T04,Stale reading,Reading >2 hours older than reference is STALE; recent reading is FRESH,Old and recent timestamp checks completed,PASS,Capture IDLE test output and dashboard stale filter
